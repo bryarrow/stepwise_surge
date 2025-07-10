@@ -1,3 +1,6 @@
+mod calculation;
+mod plot;
+
 fn main() {
-    println!("Hello, world!");
+    plot::plot_water_level_time_series(&[(-2f64,-1f64),(1f64,1f64)],"1.png").unwrap()
 }
